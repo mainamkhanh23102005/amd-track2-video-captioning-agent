@@ -1,0 +1,5 @@
+openai
+instructor
+requests
+python-dotenv
+yt-dlp

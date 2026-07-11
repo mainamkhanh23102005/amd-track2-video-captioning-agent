@@ -1,0 +1,1 @@
+"""Video captioning pipeline package."""
